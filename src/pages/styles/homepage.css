@@ -1,0 +1,154 @@
+@import "../../data/styles.css";
+
+/* --- General homepage styles --- */
+.homepage-logo-container {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  padding-top: 130px;
+}
+
+.homepage-container {
+  padding-top: 25px;
+}
+
+.homepage-first-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.homepage-first-area-left-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.homepage-title,
+.homepage-subtitle {
+  width: 85% !important;
+}
+
+.homepage-image-container {
+  width: 370px;
+  height: 370px;
+}
+
+.homepage-image-wrapper {
+  overflow: hidden;
+  border-radius: 10%;
+  transform: rotate(0deg);
+}
+
+.homepage-image-wrapper img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10%;
+}
+
+.homepage-socials {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.homepage-social-icon {
+  padding-right: 20px;
+  font-size: 25px;
+  transition: color 0.2s ease-in-out;
+  color: var(--secondary-color);
+}
+
+.homepage-social-icon:hover {
+  color: var(--primary-color);
+}
+
+/* --- Work Experience Section --- */
+.homepage-workexp {
+  padding-top: 60px;
+  margin-top: 40px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.homepage-section-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 25px;
+}
+
+/* Two-column layout: logo + content */
+.workexp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.workexp-item {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-items: start;
+  column-gap: 12px;
+}
+
+.workexp-logo {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  border-radius: 4px;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.workexp-content h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.workexp-duration {
+  margin: 4px 0 0 0;
+  font-size: 13.5px;
+  color: gray;
+}
+
+.workexp-content ul {
+  margin: 6px 0 0 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+/* Responsive behavior */
+@media (max-width: 1024px) {
+  .homepage-first-area {
+    flex-direction: column;
+  }
+
+  .homepage-first-area-left-side {
+    width: 100%;
+    order: 2;
+  }
+
+  .homepage-title,
+  .homepage-subtitle {
+    width: 100% !important;
+  }
+
+  .homepage-image-container {
+    padding: 40px 0;
+    width: 300px;
+    height: 300px;
+  }
+
+  .workexp-item {
+    grid-template-columns: 24px 1fr;
+    column-gap: 8px;
+  }
+
+  .homepage-section-title {
+    font-size: 22px;
+  }
+}
